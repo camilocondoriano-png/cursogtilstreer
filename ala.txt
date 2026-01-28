@@ -1,1 +1,4 @@
 modulo uno
+dos y tres
+git show
+elimanare el commit

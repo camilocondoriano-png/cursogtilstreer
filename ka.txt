@@ -1,0 +1,2 @@
+listo para subir que pasaria si no eilimino comits de la rama alterna
+creo este commit para eliminarlo
