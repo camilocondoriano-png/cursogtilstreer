@@ -1,2 +1,3 @@
 # a diferencia de codigos globales aadire .txt
 *.txt
+!nuevog.py
